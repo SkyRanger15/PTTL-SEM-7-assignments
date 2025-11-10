@@ -1,0 +1,6 @@
+This is a sample content file for our Python script.
+The purpose of this content is to demonstrate a search and replace operation.
+Regular expressions make content processing powerful.
+Let's see if the script can handle this content, and even this content in all caps.
+The script should replace every instance of the word "content".
+Final line of the content.

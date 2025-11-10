@@ -1,0 +1,8 @@
+ID,Name,Age,City,Salary,JoinDate
+1,Alice,28,Pune,60000.0,2022-01-15
+2,Bob,34,Mumbai,85000.0,2021-11-20
+3,Charlie,22,Pune,52000.0,2023-03-10
+4,David,29,Delhi,91000.0,2020-07-25
+5,Eve,45,Mumbai,49666.666666666664,2019-05-30
+6,Frank,29,Chennai,75000.0,2022-09-01
+7,Grace,29,Pune,65000.0,2023-01-05

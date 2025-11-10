@@ -1,0 +1,6 @@
+This is a sample text file for our Python script.
+The purpose of this TEXT is to demonstrate a search and replace operation.
+Regular expressions make text processing powerful.
+Let's see if the script can handle this Text, and even this TEXT in all caps.
+The script should replace every instance of the word "text".
+Final line of the text.
